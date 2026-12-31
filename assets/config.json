@@ -1,0 +1,52 @@
+{
+  "size": [
+    612,
+    960
+  ],
+  "frames": 504,
+  "fps": 30,
+  "words": [
+    "INFP",
+    "Holiday Travel",
+    "Diary of",
+    "Sensory",
+    "Overload",
+    "free",
+    "my",
+    "soul",
+    "The soul needs",
+    "the",
+    "wilderness to",
+    "find peace",
+    "· what i see",
+    "Summer",
+    "Moments"
+  ],
+  "name": "套框快切",
+  "slug": "nle-nested-cuts",
+  "qa": [
+    10,
+    96,
+    147,
+    242,
+    336,
+    420
+  ],
+  "slots": 8,
+  "keys": [
+    "inputs",
+    "audio",
+    "cycle",
+    "words"
+  ],
+  "decode": [
+    49,
+    58,
+    87,
+    315,
+    56,
+    85,
+    46,
+    82
+  ]
+}
